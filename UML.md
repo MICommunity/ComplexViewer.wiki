@@ -4,4 +4,4 @@ It should be considered a model of the diagram (the graphical output) not a mode
 
 I know there are some thing that will strike people as odd, e.g. why does BinaryLink contain a collection of SequenceLinks but UnaryLink does not? We can discuss later and I'll try to explain, it may be a mistake..
 
-![UML](http://www.interactionviewer.org/InteractionViewer.png)
+![UML](http://www.interactionviewer.org/InteractionViewer2.png)
